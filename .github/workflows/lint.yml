@@ -22,7 +22,7 @@ jobs:
                   node-version: ${{ matrix.node-version }}
 
             - name: Install pnpm
-              run: corepack disable && npm install -g pnpm
+              run: corepack disable && npm install -g pnpm@10.33.0
 
             - name: Install dependencies
               run: pnpm install
