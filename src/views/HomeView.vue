@@ -90,10 +90,12 @@
                 <button
                     type="button"
                     :disabled="!isSeekableToNext"
-                    @click="async () => {
-                        currentEventIndex--;
-                        await updateEventId(currentEventIndex);
-                    }"
+                    @click="
+                        async () => {
+                            currentEventIndex--;
+                            await updateEventId(currentEventIndex);
+                        }
+                    "
                 >
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-chevron-left">
                         <path stroke="none" d="M0 0h24v24H0z" fill="none" />
@@ -103,9 +105,11 @@
                 <button
                     type="button"
                     :disabled="isLoading"
-                    @click="async () => {
-                        await shareCurrentURL();
-                    }"
+                    @click="
+                        async () => {
+                            await shareCurrentURL();
+                        }
+                    "
                 >
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-share">
                         <path stroke="none" d="M0 0h24v24H0z" fill="none" />
@@ -119,10 +123,12 @@
                 <button
                     type="button"
                     :disabled="!isSeekableToPrev"
-                    @click="async () => {
-                        currentEventIndex++;
-                        await updateEventId(currentEventIndex);
-                    }"
+                    @click="
+                        async () => {
+                            currentEventIndex++;
+                            await updateEventId(currentEventIndex);
+                        }
+                    "
                 >
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-chevron-right">
                         <path stroke="none" d="M0 0h24v24H0z" fill="none" />
